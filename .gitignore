@@ -1,0 +1,9 @@
+# Large data and generated prediction files
+data/VisDrone2019-DET-val/
+data/VisDrone2019-DET-train/
+preds/
+runs/
+origin_video/*.mp4
+outputs/
+*.cache
+__pycache__/

@@ -1,0 +1,36 @@
+{
+  "infer_640": {
+    "seconds": 3.140842914581299,
+    "ms_per_image": 104.69476381937663,
+    "images": 30
+  },
+  "infer_960": {
+    "seconds": 5.193095922470093,
+    "ms_per_image": 173.10319741566977,
+    "images": 30
+  },
+  "infer_1280": {
+    "seconds": 8.27852988243103,
+    "ms_per_image": 275.95099608103436,
+    "images": 30
+  },
+  "infer_1600": {
+    "seconds": 12.071659803390503,
+    "ms_per_image": 402.3886601130168,
+    "images": 30
+  },
+  "scale_fuse_4view": {
+    "seconds": 28.06355309486389,
+    "ms_per_image": 935.4517698287964,
+    "fusion_ms_per_image": 88.4209156036377,
+    "images": 30
+  },
+  "sawbf_fuse_only": {
+    "ms_per_image": 74.8926560084025,
+    "images": 30
+  },
+  "wbf_fuse_only": {
+    "ms_per_image": 57.42210547129313,
+    "images": 30
+  }
+}

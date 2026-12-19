@@ -1,0 +1,19 @@
+{
+  "images": 548,
+  "boxes": 29081,
+  "per_class": {
+    "person": 8844,
+    "car": 14064,
+    "two-wheeler": 6173
+  },
+  "boxes_per_image_mean": 53.06751824817518,
+  "boxes_per_image_max": 304,
+  "area_px": {
+    "min": 4.0,
+    "median": 532.0,
+    "max": 355432.0,
+    "small_lt_32x32_frac": 0.6766617379044737,
+    "medium_32_to_96_frac": 0.2954162511605516,
+    "large_gt_96_frac": 0.027922010934974727
+  }
+}
